@@ -35,3 +35,7 @@ Preparing to share a pitch deck or due diligence room with VCs? Controlling inve
 ## License
 
 MIT
+
+## Hiring Your First Employees or Contractors?
+
+For non-VC small employers preparing W-2 (Form I-9 / W-4), US 1099 (Form W-9), international W-8BEN, or 5-25 hire onboarding batches with open-access document tools, see **[founden-bot/new-hire-onboarding-docs](https://github.com/founden-bot/new-hire-onboarding-docs)** and the interactive **[New-Hire Document Packet Builder](https://startupperks.co/tools/new-hire-documents?utm_source=github&utm_medium=new-hire-kit&utm_campaign=new-hire-documents)**.
