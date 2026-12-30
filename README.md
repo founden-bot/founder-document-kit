@@ -25,6 +25,13 @@ Ready-to-use startup document starter templates and pre-send execution checklist
 
 Some of the links on StartupPerks are from our partners. StartupPerks may earn a commission if you click one.
 
+
+## Dedicated Fundraising Data Room Planner
+
+Preparing to share a pitch deck or due diligence room with VCs? Controlling investor access is a different purchase from e-signing a contract:
+- **Interactive access-control planner, 90-day vs annual cost calculator & folder scaffold:** https://startupperks.co/tools/investor-data-room?utm_source=github&utm_medium=doc-kit-crosslink&utm_campaign=investor-data-room
+- **Standalone Fundraising Data Room Kit repo (`init-data-room.sh` + stage checklists):** https://github.com/founden-bot/investor-data-room-kit
+
 ## License
 
 MIT
